@@ -1,0 +1,202 @@
+@import "tailwindcss";
+
+html, body {
+  height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  background: #2b3b45;
+  background: linear-gradient(90deg,rgba(43, 59, 69, 1) 0%, rgba(75, 112, 112, 1) 35%, rgba(0, 212, 255, 1) 100%);
+  
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  
+  font-family: 'Segoe UI';
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+.main-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: 'Segoe UI';
+  gap: 30px;
+}
+.form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  overflow: hidden;
+
+  background-color: white;
+  padding: 20px 20px;
+  border-radius: 10px;
+  height: 40vh;
+  box-shadow: 5px 5px 20px hsl(0, 0%, 40%);
+  width: 30vh;
+  transition: 0.3s ease;
+  
+
+}
+.form-container:hover {
+  transform: translateY(-10px);
+}
+.title {
+  font-weight: bold;
+  font-size: 2em;
+}
+.spn1 {
+  color:  skyblue;
+  
+}
+input {
+  margin-top: 25px;
+  border-radius: 5px;
+  color: black;
+  text-indent: 20px;
+  width: 270px;
+  height: 50px;
+  border-right: none;
+  border-left: none;
+  border-top: none;
+  border-bottom: 1px solid white;
+  box-shadow: 5px 5px 5px hsl(0, 0%, 86%);
+  outline: none;
+  transition: 0.25s ease;
+}
+input:hover {
+  border-bottom: 1px solid rgb(140, 140, 140);
+}
+.submit-btn {
+  position: relative;
+  top: 20px;
+  padding: 15px 60px;
+  background-color: black;
+  color: white;
+  font-family: "Segoe UI";
+  font-weight: bold;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  transition: 0.1s ease-in-out;
+}
+.submit-btn:hover {
+  background-color: rgb(128, 197, 224);
+  border: none;
+}
+
+.submit-btn:active {
+  background-color: rgb(142, 223, 255);
+}
+
+.second-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 5px 5px 20px hsl(0, 0%, 40%);
+  width: 30vh;
+  text-align: center;
+  padding: 20px 20px;
+}
+.spn2, .spn3 {
+  font-weight: bold;
+}
+.recent-dltbtn {
+  background-color: black;
+  width: 75px;
+  height: 25px;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.recent-dltbtn:hover {
+  box-shadow: 2px 2px 5px rgb(85, 85, 85);
+}
+.recent-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+}
+.logout-btn {
+  background-color: white;
+  font-weight: bold;
+  padding: 5px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  position: relative;
+  bottom: 200px;
+  
+
+}
+.logout-btn:hover {
+  transform: translateY(-5px);
+
+}
+.logout-btn2 {
+  background-color: white;
+  font-weight: bold;
+  padding: 5px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.check-btn, .check-btn2 {
+  background-color: black;
+  font-weight: bold;
+  border-radius: 5px;
+  color: white;
+  padding: 5px 15px;
+  transition: 0.5s ease;
+  cursor: pointer;
+
+
+}
+.check-btn:hover, .check-btn2:hover {
+  transform: translateY(-5px);
+}
+.error-message {
+  color: red;
+  font-size: 12px;
+  width: 260px;
+  display: flex;
+  text-align: center;
+
+
+}
+.suggestion-txt, .suggestion-txt2, .suggestion-txt3 {
+  color: blue;
+  font-size: 12px;
+  text-align: left;
+  width: 100%;
+  display: flex;
+}
+.error3 {
+  color: red;
+  font-weight: bold;
+  border-top: 2px solid white;
+  border-left: 2px solid white;
+  border-right: 2px solid white;
+  border-bottom: 2px solid white;
+  transition: 0.2s ease;
+}
+.error3:hover {
+  border-bottom: 2px solid red;
+
+}
